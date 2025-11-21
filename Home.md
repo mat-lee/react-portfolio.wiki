@@ -9,3 +9,4 @@ Welcome to the **react-portfolio** wiki!
   - Add convolutional visualization
   - Add piece rendering
   - Fix piece spawning
+  - Render boards being annoying
